@@ -1,19 +1,229 @@
 {
- "generated": "2026-12-08T19:57:32+00:00",
+ "generated": "2026-12-09T04:33:47+00:00",
  "max_age_days": 14,
  "count": 40,
  "items": [
+  {
+   "title": "McLaren lodges review request over Norris's Abu Dhabi penalty",
+   "url": "http://www.grandprix.com/news/mclaren-lodges-review-request-over-norris-s-abu-dhabi-penalty.html",
+   "source": "GrandPrix",
+   "published": "2026-12-09T02:04:00+00:00"
+  },
+  {
+   "title": "Herta returns to Indy 500 with fourth Penske entry",
+   "url": "http://www.grandprix.com/news/herta-returns-to-indy-500-with-fourth-penske-entry.html",
+   "source": "GrandPrix",
+   "published": "2026-12-09T02:03:00+00:00"
+  },
+  {
+   "title": "Hadjar tops final test as Ferrari suffers power-unit problems",
+   "url": "http://www.grandprix.com/news/hadjar-tops-final-test-as-ferrari-suffers-power-unit-problems.html",
+   "source": "GrandPrix",
+   "published": "2026-12-09T02:02:00+00:00"
+  },
+  {
+   "title": "Hamilton says privilege is no reason to stay silent",
+   "url": "http://www.grandprix.com/news/hamilton-says-privilege-is-no-reason-to-stay-silent.html",
+   "source": "GrandPrix",
+   "published": "2026-12-09T02:01:00+00:00"
+  },
+  {
+   "title": "Lawson heads home for Race of Champions debut",
+   "url": "http://www.grandprix.com/news/lawson-heads-home-for-race-of-champions-debut.html",
+   "source": "GrandPrix",
+   "published": "2026-12-09T02:00:00+00:00"
+  },
+  {
+   "title": "Audi rue ‘missed opportunities’ in key championship battle",
+   "url": "https://www.planetf1.com/news/nico-hulkenberg-audi-missed-opportunities-haas",
+   "source": "PlanetF1",
+   "published": "2026-12-09T01:04:50+00:00"
+  },
+  {
+   "title": "Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence",
+   "url": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "source": "Motorsport",
+   "published": "2026-12-09T00:47:29+00:00"
+  },
+  {
+   "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win",
+   "url": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "source": "Motorsport",
+   "published": "2026-12-09T00:38:20+00:00"
+  },
+  {
+   "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
+   "url": "https://www.skysports.com/football/news/12040/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
+   "source": "Sky Sports",
+   "published": "2026-12-08T23:51:00+00:00"
+  },
+  {
+   "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-08T23:31:09+00:00"
+  },
+  {
+   "title": "Raducanu takes protected ranking for Australian Open",
+   "url": "https://www.skysports.com/tennis/news/12040/13621708/emma-raducanu-takes-protected-ranking-for-2027-australian-open-as-she-bids-to-return-from-injury",
+   "source": "Sky Sports",
+   "published": "2026-12-08T22:50:00+00:00"
+  },
+  {
+   "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
+   "url": "https://www.skysports.com/football/news/12040/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
+   "source": "Sky Sports",
+   "published": "2026-12-08T22:30:00+00:00"
+  },
+  {
+   "title": "LATE DRAMA! West Brom given stoppage-time penalty... but ref overturns decision!",
+   "url": "https://www.skysports.com/watch/video/13621706/west-brom-vs-cardiff-city-west-brom-given-stoppage-time-penalty-before-ref-overturns-decision",
+   "source": "Sky Sports",
+   "published": "2026-12-08T22:12:00+00:00"
+  },
+  {
+   "title": "Raphinha fires Barcelona to statement victory over Man City",
+   "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
+   "source": "Sky Sports",
+   "published": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "title": "Late PSG leveller denies Villa memorable win",
+   "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
+   "source": "Sky Sports",
+   "published": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
+   "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
+   "source": "Sky Sports",
+   "published": "2026-12-08T22:00:00+00:00"
+  },
+  {
+   "title": "Spotlight: Penske adds fourth car to run Herta in 2027 Indianapolis 500 | Brief",
+   "url": "https://www.racefans.net/2026/12/08/spotlight-penske-adds-fourth-car-to-run-herta-in-2027-indianapolis-500/",
+   "source": "RaceFans",
+   "published": "2026-12-08T21:35:11+00:00"
+  },
+  {
+   "title": "Watford hit back to hold Birmingham in six-goal thriller",
+   "url": "https://www.skysports.com/football/birmingham-city-vs-watford/report/560726",
+   "source": "Sky Sports",
+   "published": "2026-12-08T21:30:00+00:00"
+  },
+  {
+   "title": "Leaders Wolves edge win at QPR",
+   "url": "https://www.skysports.com/football/queens-park-rangers-vs-wolverhampton-wanderers/report/560729",
+   "source": "Sky Sports",
+   "published": "2026-12-08T21:30:00+00:00"
+  },
+  {
+   "title": "Moylan scores again as Cardiff hold West Brom",
+   "url": "https://www.skysports.com/football/west-bromwich-albion-vs-cardiff-city/report/560731",
+   "source": "Sky Sports",
+   "published": "2026-12-08T21:30:00+00:00"
+  },
+  {
+   "title": "Bolton earn win at Swansea",
+   "url": "https://www.skysports.com/football/swansea-city-vs-bolton-wanderers/report/560730",
+   "source": "Sky Sports",
+   "published": "2026-12-08T21:30:00+00:00"
+  },
+  {
+   "title": "Sheff Utd late show denies Millwall",
+   "url": "https://www.skysports.com/football/millwall-vs-sheffield-united/report/560728",
+   "source": "Sky Sports",
+   "published": "2026-12-08T21:30:00+00:00"
+  },
+  {
+   "title": "Lankshear nets free-kick as Boro win at struggling West Ham",
+   "url": "https://www.skysports.com/football/west-ham-united-vs-middlesbrough/report/560732",
+   "source": "Sky Sports",
+   "published": "2026-12-08T21:30:00+00:00"
+  },
+  {
+   "title": "Major free-to-air F1 news confirmed; Final on-track running of 2026 concludes – round-up",
+   "url": "https://www.planetf1.com/news/channel-4-f1-highlights-announcement-tributes",
+   "source": "PlanetF1",
+   "published": "2026-12-08T21:16:48+00:00"
+  },
+  {
+   "title": "Jose's medal joke with Bernardo Silva over 2018 Premier League title",
+   "url": "https://www.skysports.com/football/news/12040/13621684/man-city-verdicts-jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-club-stripped-of-2018-premier-league-title",
+   "source": "Sky Sports",
+   "published": "2026-12-08T21:10:00+00:00"
+  },
+  {
+   "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "published": "2026-12-08T20:53:55+00:00"
+  },
+  {
+   "title": "'As sure as night follows day!' Lankshear scores AGAIN with brilliant free-kick",
+   "url": "https://www.skysports.com/watch/video/13621658/as-sure-as-night-follows-day-will-lankshear-scores-again-with-brilliant-free-kick",
+   "source": "Sky Sports",
+   "published": "2026-12-08T20:47:00+00:00"
+  },
+  {
+   "title": "McLaren reaches decision after FIA issues $95million Lando Norris penalty",
+   "url": "https://www.planetf1.com/news/mclaren-fia-lando-norris-penalty-appeal",
+   "source": "PlanetF1",
+   "published": "2026-12-08T20:41:05+00:00"
+  },
+  {
+   "title": "McLaren requests review of Norris’s penalty which cost team third in championship | Formula 1",
+   "url": "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/",
+   "source": "RaceFans",
+   "published": "2026-12-08T20:27:23+00:00"
+  },
+  {
+   "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
+   "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "source": "Autosport",
+   "published": "2026-12-08T20:18:25+00:00"
+  },
+  {
+   "title": "McLaren launches bid to overturn Abu Dhabi GP result and reclaim third in F1 standings",
+   "url": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "source": "Motorsport",
+   "published": "2026-12-08T20:15:35+00:00"
+  },
+  {
+   "title": "Red Bull and McLaren locked in $95 million championship battle",
+   "url": "https://www.planetf1.com/news/red-bull-mclaren-locked-in-95-million-battle",
+   "source": "PlanetF1",
+   "published": "2026-12-08T20:15:28+00:00"
+  },
+  {
+   "title": "McLaren launch bid to overturn Norris penalty that cost them $10m",
+   "url": "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
+   "source": "Sky Sports",
+   "published": "2026-12-08T20:11:00+00:00"
+  },
+  {
+   "title": "‘Stop telling me useless s**t’ – Untelevised Oscar Piastri team radio after Abu Dhabi GP",
+   "url": "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-grand-prix-2026-team-radio",
+   "source": "PlanetF1",
+   "published": "2026-12-08T20:03:29+00:00"
+  },
+  {
+   "title": "Fleming urges Carse to make irresistible case for Test call up",
+   "url": "https://www.skysports.com/cricket/news/12040/13621640/stephen-fleming-urges-brydon-carse-to-make-irresistible-case-for-england-test-call-up-after-josh-tongue-is-ruled-out",
+   "source": "Sky Sports",
+   "published": "2026-12-08T19:45:00+00:00"
+  },
+  {
+   "title": "Pitch to Pod: Lionesses are heading to Brazil, but who will Wiegman take?",
+   "url": "https://www.skysports.com/football/live-blog/12040/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+   "source": "Sky Sports",
+   "published": "2026-12-08T19:35:00+00:00"
+  },
   {
    "title": "Mark Webber sends message after major F1 broadcast announcement",
    "url": "https://www.planetf1.com/news/mark-webber-f1-channel-4-tributes",
    "source": "PlanetF1",
    "published": "2026-12-08T19:05:36+00:00"
-  },
-  {
-   "title": "How Bellingham has improved under Mourinho explained",
-   "url": "https://www.skysports.com/football/news/12040/13616419/jude-bellingham-under-jose-mourinho-real-madrid-star-has-improved-under-the-legendary-portuguese-coach-but-why",
-   "source": "Sky Sports",
-   "published": "2026-12-08T19:00:00+00:00"
   },
   {
    "title": "Hamilton responds after Musk disputes his claim children are starving in Gaza | Formula 1",
@@ -22,226 +232,16 @@
    "published": "2026-12-08T18:58:00+00:00"
   },
   {
-   "title": "West Ham vs Middlesbrough LIVE!",
-   "url": "https://www.skysports.com/football/west-ham-united-vs-middlesbrough/live/560732",
+   "title": "Leaders Wolves win; Boro win at West Ham - Championship highlights",
+   "url": "https://www.skysports.com/football/live-blog/12040/13621602/west-ham-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights",
    "source": "Sky Sports",
    "published": "2026-12-08T18:50:00+00:00"
-  },
-  {
-   "title": "Barcelona vs Man City LIVE!",
-   "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/live/577689",
-   "source": "Sky Sports",
-   "published": "2026-12-08T18:30:00+00:00"
-  },
-  {
-   "title": "Aston Villa vs PSG LIVE!",
-   "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/live/577688",
-   "source": "Sky Sports",
-   "published": "2026-12-08T18:30:00+00:00"
-  },
-  {
-   "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
-   "url": "https://www.skysports.com/f1/news/12040/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
-   "source": "Sky Sports",
-   "published": "2026-12-08T18:10:00+00:00"
   },
   {
    "title": "Liam Lawson to drive in 2027 Race of Champions",
    "url": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "source": "Motorsport",
    "published": "2026-12-08T18:06:16+00:00"
-  },
-  {
-   "title": "Lowry, Molinari name Ryder Cup heroes in 2027 Team Cup squads",
-   "url": "https://www.skysports.com/golf/news/12040/13621625/ryder-cup-stars-named-in-2027-team-cup-squad-as-shane-lowry-and-francesco-molinari-captain-europe-vs-gbi-warm-up-event",
-   "source": "Sky Sports",
-   "published": "2026-12-08T18:00:00+00:00"
-  },
-  {
-   "title": "How Man City plan to appeal verdicts",
-   "url": "https://www.skysports.com/football/news/12040/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
-   "source": "Sky Sports",
-   "published": "2026-12-08T17:11:00+00:00"
-  },
-  {
-   "title": "New Liam Lawson announcement as New Zealand homecoming confirmed",
-   "url": "https://www.planetf1.com/news/liam-lawson-race-of-champions-2027-new-zealand",
-   "source": "PlanetF1",
-   "published": "2026-12-08T17:00:54+00:00"
-  },
-  {
-   "title": "The emails that first revealed how Man City planned to falsify their accounts",
-   "url": "https://www.skysports.com/football/news/12040/13621588/man-city-charges-the-emails-that-first-revealed-how-club-planned-to-falsify-their-accounts",
-   "source": "Sky Sports",
-   "published": "2026-12-08T17:00:00+00:00"
-  },
-  {
-   "title": "Zirkzee and Heaven start for Man Utd vs RB Leipzig LIVE!",
-   "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691",
-   "source": "Sky Sports",
-   "published": "2026-12-08T17:00:00+00:00"
-  },
-  {
-   "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "source": "Motorsport",
-   "published": "2026-12-08T16:54:32+00:00"
-  },
-  {
-   "title": "Aidan O'Brien is out to make a stand at Lingfield Park",
-   "url": "https://www.skysports.com/racing/news/12040/13621613/aidan-obrien-is-out-to-make-a-stand-at-lingfield-park",
-   "source": "Sky Sports",
-   "published": "2026-12-08T16:52:00+00:00"
-  },
-  {
-   "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
-   "url": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "source": "Motorsport",
-   "published": "2026-12-08T16:45:57+00:00"
-  },
-  {
-   "title": "Pictures: Hadjar leads final test of 2026 at Yas Marina | Formula 1",
-   "url": "https://www.racefans.net/2026/12/08/pictures-hadjar-leads-final-test-of-2026-at-yas-marina/",
-   "source": "RaceFans",
-   "published": "2026-12-08T16:42:41+00:00"
-  },
-  {
-   "title": "Stokes signs one-year flexible deal with Durham",
-   "url": "https://www.skysports.com/cricket/news/12040/13621595/ben-stokes-former-england-captain-signs-one-year-flexible-contract-with-durham-that-will-allow-him-to-play-in-the-ipl",
-   "source": "Sky Sports",
-   "published": "2026-12-08T16:30:00+00:00"
-  },
-  {
-   "title": "History maker! Loughnane breaks Flat record for most wins in a calendar year",
-   "url": "https://www.skysports.com/watch/video/13621597/history-maker-loughnane-breaks-flat-record-for-most-wins-in-a-calendar-year",
-   "source": "Sky Sports",
-   "published": "2026-12-08T16:20:00+00:00"
-  },
-  {
-   "title": "Red Bull hail ‘very ballsy’ McLaren call in F1 battle",
-   "url": "https://www.planetf1.com/news/red-bull-mclaren-ballsy-strategy-abu-dhabi",
-   "source": "PlanetF1",
-   "published": "2026-12-08T16:04:50+00:00"
-  },
-  {
-   "title": "What's next in darts? Key dates in 2027",
-   "url": "https://www.skysports.com/darts/news/12040/13621500/darts-2027-schedule-and-dates-premier-league-world-matchplay-world-grand-prix-and-more-with-luke-littler-in-action",
-   "source": "Sky Sports",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "title": "Teen prodigy Baysal responds to Littler after deciding to play for Turkey",
-   "url": "https://www.skysports.com/darts/news/12040/13621499/kaya-baysal-says-luke-littler-is-entitled-to-his-opinion-after-deciding-to-represent-turkey-at-the-world-darts-championship",
-   "source": "Sky Sports",
-   "published": "2026-12-08T16:00:00+00:00"
-  },
-  {
-   "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase",
-   "url": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "source": "Motorsport",
-   "published": "2026-12-08T15:53:12+00:00"
-  },
-  {
-   "title": "He's done it! Loughnane makes history at Southwell",
-   "url": "https://www.skysports.com/racing/news/12040/13621581/billy-loughnane-makes-history-at-southwell-breaking-sir-gordon-richards-record-for-most-wins-in-a-calendar-year",
-   "source": "Sky Sports",
-   "published": "2026-12-08T15:30:00+00:00"
-  },
-  {
-   "title": "Hadjar fastest as Ferrari suffer power unit issues in post-season F1 Test",
-   "url": "https://www.skysports.com/f1/news/12040/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
-   "source": "Sky Sports",
-   "published": "2026-12-08T15:15:00+00:00"
-  },
-  {
-   "title": "Mika Hakkinen daughter at centre of new announcement",
-   "url": "https://www.planetf1.com/news/mika-hakkinen-daughter-at-centre-of-new-announcement",
-   "source": "PlanetF1",
-   "published": "2026-12-08T15:09:06+00:00"
-  },
-  {
-   "title": "F1 results: Abu Dhabi post-season test",
-   "url": "https://www.planetf1.com/news/f1-results-abu-dhabi-test-2026",
-   "source": "PlanetF1",
-   "published": "2026-12-08T14:38:33+00:00"
-  },
-  {
-   "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
-   "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "published": "2026-12-08T14:36:48+00:00"
-  },
-  {
-   "title": "Red Bull fastest in Abu Dhabi F1 tyre test, Ferrari hit by power unit problems",
-   "url": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "source": "Motorsport",
-   "published": "2026-12-08T14:31:00+00:00"
-  },
-  {
-   "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
-   "url": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "published": "2026-12-08T14:15:28+00:00"
-  },
-  {
-   "title": "Liverpool latest: Alisson reiterates desire to extend contract",
-   "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "published": "2026-12-08T14:00:00+00:00"
-  },
-  {
-   "title": "Lando Norris' F1 Abu Dhabi GP penalty was \"straightforward\" - Red Bull",
-   "url": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "source": "Motorsport",
-   "published": "2026-12-08T13:42:18+00:00"
-  },
-  {
-   "title": "F1 LIVE Milan: Everything you need to know about F1 2027 season launch",
-   "url": "https://www.planetf1.com/news/f1-live-milan-2027-how-to-buy-tickets-prices",
-   "source": "PlanetF1",
-   "published": "2026-12-08T13:28:19+00:00"
-  },
-  {
-   "title": "Risk of contracting flu a worry for Fury and Joshua",
-   "url": "https://www.skysports.com/boxing/news/12040/13621538/fury-vs-joshua-high-risk-of-illness-a-concern-for-both-tyson-fury-and-anthony-joshua-amid-record-flu-diagnoses-in-uk",
-   "source": "Sky Sports",
-   "published": "2026-12-08T13:28:00+00:00"
-  },
-  {
-   "title": "F1 75 to be replicated with Milan season launch event for 2027",
-   "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "published": "2026-12-08T13:05:22+00:00"
-  },
-  {
-   "title": "Stella reveals how McLaren will use Lambiase's 'championship experience'",
-   "url": "https://www.skysports.com/f1/news/12040/13621228/mclaren-boss-andrea-stella-reveals-how-gianpiero-lambiases-championship-experience-will-be-used-following-red-bull-exit",
-   "source": "Sky Sports",
-   "published": "2026-12-08T13:00:00+00:00"
-  },
-  {
-   "title": "F1 to hold 2027 season launch event in Milan",
-   "url": "https://www.motorsport.com/f1/news/f1-to-hold-2027-season-launch-event-in-milan/10881527/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "source": "Motorsport",
-   "published": "2026-12-08T12:57:32+00:00"
-  },
-  {
-   "title": "F1 prospect, 16, signals change in McLaren focus",
-   "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "published": "2026-12-08T12:23:10+00:00"
-  },
-  {
-   "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
-   "url": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "source": "Autosport",
-   "published": "2026-12-08T12:11:55+00:00"
-  },
-  {
-   "title": "McLaren announces ‘new era’ for driver development amid triple junior departure",
-   "url": "https://www.planetf1.com/news/mclaren-driver-development-triple-departure",
-   "source": "PlanetF1",
-   "published": "2026-12-08T11:49:00+00:00"
   }
  ]
 }
